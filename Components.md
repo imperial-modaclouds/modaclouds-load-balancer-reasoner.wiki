@@ -28,7 +28,7 @@ into the MODAClouds SDA.
 # Load balancing reasoner
 
 The Load balancing adaptor is the core of the MODAClouds Load Balancer. It implements two approaches,
-optimization and heuristic algorithms, described in [2][3] to decide the optimal routing weights
+optimization and heuristic algorithms, described in [1][2] to decide the optimal routing weights
 for the weighted round robin policies to optimize system revenue. The optimization algorithm requires
 more parameters than the heuristic one, including the total number of users running in the system and the
 think time between them. These metrics could be approximated from the Haproxy logs. This algorithm
@@ -42,3 +42,9 @@ does the analysis based on the information. Once the optimal weight is obtained 
 will update the new weights with a REST API to the Haproxy. The REST API exposes services allowing
 adding/updating/removing frontend, backend, servers defined in Haproxy. The detailed service could be
 found in [Haproxy Rest API](bitbucket.org/igabriel/pyhrapi).
+
+[1] J. Anselmi and G. Casale, “Heavy-traffic revenue maximization in parallel multiclass queues,” Performance
+Evaluation, vol. 70, no. 10, pp. 806–821, 2013.
+
+[2] G. Casale, F. Kalo, J. F. P´erez, W. Wang, D. Ardagna, M. Ciavotta, and G. Iuhasz, “D6.4 run-time
+adaptation policies,” 2014.
