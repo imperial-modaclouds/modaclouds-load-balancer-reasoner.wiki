@@ -12,6 +12,6 @@ In general, the MODAClouds Load Balancer contains several subcomponents:
 
 These wiki pages may be relevant to users:
 
-* [Components]()
+* [Components](https://github.com/imperial-modaclouds/modaclouds-loadBalancer/wiki/Components)
 
 [1]: J. Anselmi and G. Casale, “Heavy-traffic revenue maximization in parallel multiclass queues,” Perform. Eval., 70(10), 806-821, 2013.
