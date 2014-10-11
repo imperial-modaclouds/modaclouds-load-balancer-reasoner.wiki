@@ -16,4 +16,6 @@ These wiki pages may be relevant to users:
 
 * [User Guide](https://github.com/imperial-modaclouds/modaclouds-loadBalancer/wiki/User-Guide)
 
+* [Compilation and Running](https://github.com/imperial-modaclouds/modaclouds-loadBalancer/wiki/Compilation-and-Running)
+
 [1]: J. Anselmi and G. Casale, “Heavy-traffic revenue maximization in parallel multiclass queues,” Perform. Eval., 70(10), 806-821, 2013.
