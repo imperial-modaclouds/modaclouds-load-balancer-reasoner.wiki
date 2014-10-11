@@ -3,7 +3,7 @@ The Haproxy log data collector is integrated with the [MODAClouds Data Collector
 and usage is the same as described in Data Collector. In particular, the configurations for the Haproxy log
 collector requires the following parameters:
 
-*logFileName: the full path of the Haproxy log file
+* logFileName: the full path of the Haproxy log file
 
 * samplingTime: the period to parse the log file in seconds
 
