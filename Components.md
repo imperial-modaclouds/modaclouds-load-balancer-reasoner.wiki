@@ -1,4 +1,4 @@
-Below is the brief introduction of the components of the MODAClouds Load Balancer. Please have a look at **MODAClouds D6.5.2** deliverable for more details.
+Below is the brief introduction of the components of the MODAClouds Load Balancer. Please have a look at _**MODAClouds D6.5.2**_ deliverable for more details.
 
 # Haproxy log data collector
 In order to observer the change of the system, we develop a log file collector for Haproxy. This log
