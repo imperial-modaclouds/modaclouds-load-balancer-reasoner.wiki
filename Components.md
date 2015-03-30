@@ -29,7 +29,7 @@ into the MODAClouds SDA.
 
 # Load balancing reasoner
 
-The Load balancing adaptor is the core of the MODAClouds Load Balancer. It implements two approaches,
+The Load balancing reasoner is the core of the MODAClouds Load Balancer. It implements two load independent approaches,
 optimization and heuristic algorithms, described in [1][2] to decide the optimal routing weights
 for the weighted round robin policies to optimize system revenue. The optimization algorithm requires
 more parameters than the heuristic one, including the total number of users running in the system and the
@@ -39,7 +39,9 @@ to achieve near optimal results with only the demands for each class of users an
 to achieve good performance for large scale systems. The algorithm is shown to perform best in heavy
 load.
 
-The Load balancing adaptor first reads the demands generated from the demand estimation SDA, then
+The Load balancing reasoner also implements a load dependent algorithm for scenarios that the service demand vary with the number of active jobs on the server. A typical one is the multi-core servers. 
+
+The Load balancing reasoner first reads the demands generated from the demand estimation SDA, then
 does the analysis based on the information. Once the optimal weight is obtained from the algorithm, it
 will update the new weights with a REST API to the Haproxy. The REST API exposes services allowing
 adding/updating/removing frontend, backend, servers defined in Haproxy. The detailed service could be
