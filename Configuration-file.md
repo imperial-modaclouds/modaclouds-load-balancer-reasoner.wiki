@@ -26,6 +26,6 @@ For each field, it has the following meaning:
 
 * revenue: the revenue for each class of user
 
-* algorithm: the algorithm for the load balancing reasoner to use. Currently it's either "Heuristic" or "LI" 
+* algorithm: the algorithm for the load balancing reasoner to use. Currently it's either "Heuristic", "LI" or "LD". The first two are the load-independent algorithms and the last one is the load dependent algorithm. 
 
 * period: the period of time to change the weights of the Haproxy load balancer
